@@ -56,7 +56,7 @@
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
 | **GEPRO** | Painel administrativo para a Prefeitura de Camaçari, com tema Gentelella e gráficos ECharts | PHP · Bootstrap · ECharts |
-| **[EcoBee](https://github.com/mariaazainee-gif/Site-EcoBee)** | Site da loja virtual de acessórios de crochê 🚧 em desenvolvimento | TypeScript · Vite |
+| **[EcoBee](https://github.com/mariaazainee-gif/Site-EcoBee)** | Site da loja virtual de acessórios de crochê 🚧 em desenvolvimento | Js, HTML e CSS · Vite |
 | **MiAU** | Alimentador automático de pets com IoT, projeto do curso do SENAI | C++ · IoT |
 | **[Gerenciador de Tarefas](#)** | CRUD de gerenciamento de tarefas, projeto acadêmico | Node.js |
 
