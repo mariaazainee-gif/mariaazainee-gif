@@ -8,7 +8,7 @@
 
 - 🎓 Estudante de **Desenvolvimento de Sistemas** (SENAI Camaçari) e de **Análise e Desenvolvimento de Sistemas** (Cruzeiro do Sul)
 - 💻 Atualmente estagiando na **Prefeitura Municipal de Camaçari**, desenvolvendo o painel administrativo **GEPRO** com PHP e Bootstrap
-- 🧶 Fundadora da **EcoBee**, loja virtual de acessórios de crochê
+- 🧶 Fundadora da **Ovelie**, loja virtual de acessórios de crochê
 - 🔭 Em foco agora: aprofundando meus estudos em **PHP** e **Bootstrap**
 - 🌱 Curiosa e sempre aprendendo algo novo
 - 📫 Como me encontrar: [LinkedIn](https://www.linkedin.com/in/maria-zaine-7a060b180/) · [Instagram da EcoBee](https://www.instagram.com/ecobee.atelie/)
